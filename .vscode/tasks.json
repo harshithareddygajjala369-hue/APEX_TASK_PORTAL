@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Apex Task Portal",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-Command",
+        "Start-Process powershell -ArgumentList '-NoProfile -ExecutionPolicy Bypass -Command \"Set-Location \"'c:\\Users\\harsh\\.gemini\\antigravity-ide\\scratch\\apex-task-portal\\backend\"'; npm run dev\"' -WorkingDirectory 'c:\\Users\\harsh\\.gemini\\antigravity-ide\\scratch\\apex-task-portal\\backend' ; Start-Process powershell -ArgumentList '-NoProfile -ExecutionPolicy Bypass -Command \"Set-Location \"'c:\\Users\\harsh\\.gemini\\antigravity-ide\\scratch\\apex-task-portal\\frontend\"'; npm run dev -- --host 0.0.0.0\"' -WorkingDirectory 'c:\\Users\\harsh\\.gemini\\antigravity-ide\\scratch\\apex-task-portal\\frontend'"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
